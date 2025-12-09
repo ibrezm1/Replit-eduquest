@@ -4,7 +4,7 @@ import path from "path";
 import runtimeErrorOverlay from "@replit/vite-plugin-runtime-error-modal";
 
 export default defineConfig({
-  base: "/YOUR_REPOSITORY_NAME/", // TODO: Replace with your GitHub repository name
+  base: "/Replit-eduquest/",
   plugins: [
     react(),
     runtimeErrorOverlay(),
